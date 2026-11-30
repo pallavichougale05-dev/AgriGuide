@@ -411,15 +411,6 @@ Possible improvements include:
 
 ---
 
-## 👩‍💻 Project Team
-
-**Project Name:** AgriGuide – Smart Farming Assistance Platform
-
-**Department:** Data Science Engineering
-
-**Degree:** Bachelor of Technology (B.Tech)
-
----
 
 ## 📚 References
 
